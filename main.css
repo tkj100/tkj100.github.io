@@ -1,11 +1,12 @@
-body {
-    .image-text {
-        background-image: url('imgs/sketch.jpg');
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
-    }
+.image-text {
+    background-size: 12.5%;
+    background-image: url('imgs/sketch.jpg');
+    opacity: 0.825;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
+
 
 /* Mobile */
 @media (max-width: 480px) {
