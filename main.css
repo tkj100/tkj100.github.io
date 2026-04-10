@@ -1,7 +1,7 @@
 .image-text {
     background-size: 12.5%;
     background-image: url('imgs/sketch.jpg');
-    opacity: 0.825;
+    opacity: 0.715;
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -51,4 +51,8 @@
         background-size: cover;
         background-color: rgba(125, 125, 125, 0.475);
     }
+}
+
+.imgBaseThingy {
+
 }
